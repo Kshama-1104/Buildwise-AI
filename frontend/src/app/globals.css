@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+:root,
+.light {
+  color-scheme: light;
+  --background: #f6f8fb;
+  --foreground: #0f172a;
+  --muted: #526071;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #526071;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-muted: #eef3f8;
+  --panel: #ffffff;
+  --panel-strong: #ffffff;
+  --border: #cbd5e1;
+  --border-strong: #94a3b8;
+  --shadow-soft: 0 10px 28px rgba(15, 23, 42, 0.08);
+  --shadow-card: 0 18px 44px rgba(15, 23, 42, 0.1);
+  --shadow-panel: 0 24px 72px rgba(15, 23, 42, 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #07100f;
+  --foreground: #f4f7f2;
+  --muted: #9ca8a5;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --surface: rgba(8, 20, 18, 0.92);
+  --surface-subtle: rgba(255, 255, 255, 0.06);
+  --surface-muted: rgba(255, 255, 255, 0.1);
+  --panel: rgba(7, 16, 15, 0.72);
+  --panel-strong: rgba(8, 20, 18, 0.9);
+  --border: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.22);
+  --shadow-card: 0 22px 56px rgba(0, 0, 0, 0.24);
+  --shadow-panel: 0 24px 80px rgba(0, 0, 0, 0.26);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+  letter-spacing: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(246, 248, 251, 0.98), rgba(238, 245, 242, 0.96) 42%, rgba(246, 248, 251, 1)),
+    var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dark body {
+  background:
+    linear-gradient(180deg, rgba(7, 16, 15, 0.98), rgba(10, 32, 30, 0.93) 42%, rgba(7, 16, 15, 1)),
+    var(--background);
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.28);
+}
+
+.hero-visual {
+  background-image:
+    linear-gradient(90deg, rgba(7, 16, 15, 0.93) 0%, rgba(7, 16, 15, 0.78) 38%, rgba(7, 16, 15, 0.22) 100%),
+    url("/assets/buildwise-hero.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.mesh-band {
+  background:
+    linear-gradient(135deg, rgba(20, 184, 166, 0.1), transparent 34%),
+    linear-gradient(225deg, rgba(245, 158, 11, 0.1), transparent 36%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(241, 245, 249, 0.86));
+}
+
+.dark .mesh-band {
+  background:
+    linear-gradient(135deg, rgba(20, 184, 166, 0.18), transparent 34%),
+    linear-gradient(225deg, rgba(245, 158, 11, 0.13), transparent 36%),
+    linear-gradient(180deg, rgba(8, 20, 18, 0.72), rgba(7, 16, 15, 0.86));
+}
+
+.glass-panel {
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(22px);
+}
+
+.dark .glass-panel {
+  box-shadow: var(--shadow-panel);
+}
+
+.bw-card {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.bw-card-soft {
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  box-shadow: var(--shadow-soft);
+}
+
+.bw-card-inset {
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+}
+
+.bw-text-primary {
+  color: var(--text-primary);
+}
+
+.bw-text-secondary {
+  color: var(--text-secondary);
+}
+
+.bw-text-muted {
+  color: var(--text-muted);
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(20, 184, 166, 0.45) transparent;
+}
+
+.answer-glow {
+  animation: answer-glow 1.8s ease-out;
+}
+
+@keyframes answer-glow {
+  0% {
+    border-color: rgba(45, 212, 191, 0.9);
+    box-shadow:
+      0 0 0 4px rgba(20, 184, 166, 0.18),
+      0 24px 80px rgba(20, 184, 166, 0.22);
+    transform: translateY(-2px);
+  }
+
+  55% {
+    border-color: rgba(245, 158, 11, 0.55);
+    box-shadow:
+      0 0 0 3px rgba(245, 158, 11, 0.12),
+      0 24px 80px rgba(20, 184, 166, 0.16);
+  }
+
+  100% {
+    border-color: var(--border);
+    box-shadow: var(--shadow-panel);
+    transform: translateY(0);
+  }
+}
