@@ -11,7 +11,7 @@
   |
   <a href="https://buildwise-ai-75no.onrender.com/health"><strong>Health</strong></a>
   |
-  <a href="https://github.com/gagandeepsingh76/buildwise-ai"><strong>Repository</strong></a>
+  <a href="https://github.com/Kshama-1104/Buildwise-AI"><strong>Repository</strong></a>
 </p>
 
 <p align="center">
@@ -86,8 +86,8 @@ curl https://buildwise-ai-75no.onrender.com/health
 Source code:
 
 <p align="center">
-  <a href="https://github.com/gagandeepsingh76/buildwise-ai">
-    <strong>https://github.com/gagandeepsingh76/buildwise-ai</strong>
+  <a href="https://github.com/Kshama-1104/Buildwise-AI">
+    <strong>https://github.com/Kshama-1104/Buildwise-AI</strong>
   </a>
 </p>
 
@@ -602,7 +602,7 @@ Vercel frontend:
 | Frontend | Vercel | [buildwise-ai-two.vercel.app](https://buildwise-ai-two.vercel.app) | Live |
 | Backend API | Render | [buildwise-ai-75no.onrender.com](https://buildwise-ai-75no.onrender.com) | Live |
 | Health Check | Render | [/health](https://buildwise-ai-75no.onrender.com/health) | Available |
-| Repository | GitHub | [buildwise-ai](https://github.com/gagandeepsingh76/buildwise-ai) | Public |
+| Repository | GitHub | [buildwise-ai](https://github.com/Kshama-1104/Buildwise-AI) | Public |
 
 ---
 
@@ -706,16 +706,6 @@ Recommended production practices:
 - Automated document refresh from official portals.
 - Audit logs for document ingestion and admin activity.
 - OCR pipeline for scanned building bylaws and legacy circulars.
-
----
-
-## Author
-
-**Gagandeep Singh**
-
-GitHub: [@gagandeepsingh76](https://github.com/gagandeepsingh76)
-
-Project: [BuildWise AI](https://github.com/gagandeepsingh76/buildwise-ai)
 
 ---
 
