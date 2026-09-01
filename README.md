@@ -15,7 +15,7 @@
   |
   <a href="https://buildwise-ai-75no.onrender.com/health"><strong>Health Check</strong></a>
   |
-  <a href="https://github.com/gagandeepsingh76/buildwise-ai"><strong>Repository</strong></a>
+  <a href="https://github.com/Kshama-1104/Buildwise-AI"><strong>Repository</strong></a>
 </p>
 
 <p align="center">
