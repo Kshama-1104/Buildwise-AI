@@ -891,7 +891,7 @@ This checkout does not currently include a standalone `LICENSE` file. Add an exp
 
 ## Contact
 
-**Gagandeep Singh**
+**Kshama Mishra**
 
 - GitHub: [@Kshama-1104](https://github.com/Kshama-1104)
 - Project: [BuildWise AI](https://github.com/Kshama-1104/buildwise-ai)
